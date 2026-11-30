@@ -1,6 +1,6 @@
 # GPS Escape
 
-> Guía independiente de escape rooms físicos en España por provincias: mapa, fichas revisadas a mano y un top propio en cada zona. 1276 salas abiertas en 27 zonas. Solo se publican salas abiertas y ningún local paga por aparecer ni por su puesto.
+> Guía independiente de escape rooms físicos en España por provincias: mapa, fichas revisadas a mano y un top propio en cada zona. 1272 salas abiertas en 27 zonas. Solo se publican salas abiertas y ningún local paga por aparecer ni por su puesto.
 
 Cada ficha de sala reúne categoría, número de jugadores, duración, dificultad, precio orientativo cuando el local lo publica, ubicación y enlace a la web del local para reservar.
 
@@ -63,7 +63,7 @@ Cada ficha de sala reúne categoría, número de jugadores, duración, dificulta
 - [Mejores escape rooms de Málaga](https://gpsescape.es/malaga/mejores/): top 15 en orden
 - [Todas las salas de Málaga](https://gpsescape.es/malaga/salas/): listado completo
 - [Los mejores escape rooms de Vélez-Málaga](https://gpsescape.es/malaga/municipio/velez-malaga/): salas del top 15 de Málaga en Vélez-Málaga y el resto de la ciudad
-- [Galicia](https://gpsescape.es/galicia/): mapa con 67 salas abiertas
+- [Galicia](https://gpsescape.es/galicia/): mapa con 63 salas abiertas
 - [Mejores escape rooms de Galicia](https://gpsescape.es/galicia/mejores/): top 15 en orden
 - [Todas las salas de Galicia](https://gpsescape.es/galicia/salas/): listado completo
 - [Los mejores escape rooms de A Coruña](https://gpsescape.es/galicia/municipio/a-coruna/): salas del top 15 de Galicia en A Coruña y el resto de la ciudad
