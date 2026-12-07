@@ -89,14 +89,20 @@
   <div class="wrap">
     <h1>¿Falta tu escape room?</h1>
     <p class="lead">Cuéntanos qué sala falta o qué dato no cuadra. No publicamos nada sin comprobarlo: si nos dejas la web o una forma de contacto, la revisión va más rápida.</p>
-    <form name="alta-sala" method="POST" action="https://formsubmit.co/a49ae230a6a3f6aa810ac7208f7a2159">
+    <!-- 7/12 (Santi): la dirección de FormSubmit ya no está en el HTML; el script del final la pone cuando alguien escribe en el
+         formulario (data-k es el código al revés) y frena los envíos hechos en menos de 4 s. Así no la leen los robots que envían
+         directamente a FormSubmit. -->
+    <form name="alta-sala" method="POST" action="/gracias/" data-k="9512a7f8027ca018aa6f3a6a032ea94a">
+      <noscript><p class="hint"><strong>Para enviar el formulario hace falta tener JavaScript activado.</strong> Si no puedes, escríbenos a hola@gpsescape.es.</p></noscript>
       <input type="hidden" name="_subject" value="GPS Escape · nueva sala propuesta" />
       <input type="hidden" name="_next" value="https://gpsescape.es/gracias/" />
       <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="_template" value="table" />
       <!-- 24/11 (Santi): FormSubmit descarta en su servidor los envíos que contengan alguna de estas frases (máx. 20). Solo frases
-           de publicidad en inglés que nunca saldrán en una propuesta de sala de verdad; nada que pueda ser el nombre de una sala. -->
-      <input type="hidden" name="_blacklist" value="withtourists, tourist catalog, listing in the catalog, backlink, guest post, link building, SEO services, search engine optimization, web development services, digital marketing agency, increase your traffic, rank higher, first page of Google, free listing, our catalog, register your business, sponsored post, marketing services, lead generation, website redesign" />
+           de publicidad en inglés que nunca saldrán en una propuesta de sala de verdad; nada que pueda ser el nombre de una sala.
+           7/12: entran las marcas fijas de la campaña «Tourist» (dirección «1 Main Street», sus dominios y sus frases) en lugar de
+           seis frases genéricas de SEO que no habían llegado nunca. -->
+      <input type="hidden" name="_blacklist" value="Main Street, worldtourist, touristinvite, withtourists, catalog for travelers, travel catalogue, tourist catalog, listing in the catalog, no commission, free listing, our catalog, register your business, backlink, guest post, link building, SEO services, search engine optimization, web development services, digital marketing agency, marketing services" />
       <div class="hp" aria-hidden="true"><label>No rellenes este campo <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label></div>
       <div class="f2">
         <label>Nombre de la sala <input name="sala" required autocomplete="off" /></label>
@@ -166,6 +172,10 @@
   <div class="t-legal"><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a><a href="#" data-cookie-prefs onclick="if(window.googlefc){googlefc.callbackQueue.push({CONSENT_DATA_READY:function(){googlefc.showRevocationMessage()}});return false}">Preferencias de cookies</a></div>
   <p class="t-copy">© 2026 GPS Escape</p>
 </footer>
+<script>(function(){var f=document.forms['alta-sala'];if(!f||!f.getAttribute('data-k'))return;var t0=Date.now(),ok=0;
+function arm(){if(ok)return;ok=1;f.action='https://formsubmit.co/'+f.getAttribute('data-k').split('').reverse().join('');}
+f.addEventListener('input',arm);f.addEventListener('change',arm);
+f.addEventListener('submit',function(e){if(Date.now()-t0<4000){e.preventDefault();var m=f.querySelector('.f-espera');if(!m){m=document.createElement('p');m.className='hint f-espera';m.setAttribute('role','status');f.insertBefore(m,f.firstChild);}m.textContent='Espera un par de segundos y vuelve a enviarlo.';return;}arm();});})();</script>
 <script src="/stats.js?v=2"></script>
 <script src="/portada.js?v=14"></script>
 <script src="/buscar.js?v=d80fdb05" defer></script>
