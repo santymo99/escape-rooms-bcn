@@ -1,6 +1,6 @@
 # GPS Escape
 
-> Guía independiente de escape rooms físicos en España por provincias: mapa, fichas revisadas a mano y un top propio en cada zona. 1267 salas abiertas en 27 zonas. Solo se publican salas abiertas y ningún local paga por aparecer ni por su puesto.
+> Guía independiente de escape rooms físicos en España por provincias: mapa, fichas revisadas a mano y un top propio en cada zona. 1266 salas abiertas en 27 zonas. Solo se publican salas abiertas y ningún local paga por aparecer ni por su puesto.
 
 Cada ficha de sala reúne categoría, número de jugadores, duración, dificultad, precio orientativo cuando el local lo publica, ubicación y enlace a la web del local para reservar.
 
@@ -26,7 +26,7 @@ Cada ficha de sala reúne categoría, número de jugadores, duración, dificulta
 - [Mejores escape rooms de Valencia](https://gpsescape.es/valencia/mejores/): top 50 en orden
 - [Todas las salas de Valencia](https://gpsescape.es/valencia/salas/): listado completo
 - [Los mejores escape rooms de Ontinyent](https://gpsescape.es/valencia/municipio/ontinyent/): salas del top 50 de Valencia en Ontinyent y el resto de la ciudad
-- [Madrid](https://gpsescape.es/madrid/): mapa con 226 salas abiertas
+- [Madrid](https://gpsescape.es/madrid/): mapa con 225 salas abiertas
 - [Mejores escape rooms de Madrid](https://gpsescape.es/madrid/mejores/): top 100 en orden
 - [Todas las salas de Madrid](https://gpsescape.es/madrid/salas/): listado completo
 - [Los mejores escape rooms de Fuenlabrada](https://gpsescape.es/madrid/municipio/fuenlabrada/): salas del top 100 de Madrid en Fuenlabrada y el resto de la ciudad
